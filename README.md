@@ -39,12 +39,10 @@
 - **Frontend**: HTML5, CSS3, JavaScript (ES6+)
 - **API**: [GNews API](https://gnews.io/) (CORS 지원)
 - **배포**: GitHub Pages
-- **자동화**: GitHub Actions (매일 자동 배포)
 
-### 📅 자동 업데이트
+### 📅 자동 갱신
 
-- GitHub Actions를 통해 매일 한국 시간 오전 9시에 자동 배포
-- 페이지 열람 중에도 1시간마다 자동으로 최신 뉴스 갱신
+- 페이지 열람 중 1시간마다 자동으로 최신 뉴스 갱신
 
 ### 💡 왜 GNews API인가?
 
