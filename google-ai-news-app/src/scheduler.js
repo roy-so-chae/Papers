@@ -11,18 +11,23 @@ const VERSION = '1.0.0';
 
 /**
  * Initialize news collection scheduler
- * Runs every day at 7:00 AM
+ * DISABLED: Automatic scheduling is currently disabled
+ * Use the manual "Refresh News" button in the UI to collect news
  */
 function initScheduler() {
-  // Schedule: Run at 7:00 AM every day
-  // Cron format: minute hour day month weekday
+  console.log('📅 Scheduler: DISABLED');
+  console.log('   Automatic news collection is turned off');
+  console.log('   Use the "Refresh News" button to manually collect news\n');
+
+  // DISABLED: Automatic scheduling
+  // Uncomment the code below to enable automatic daily news collection at 7:00 AM
+  /*
   const schedule = '0 7 * * *';
 
   console.log('📅 Scheduler initialized');
   console.log(`   Schedule: Every day at 7:00 AM`);
   console.log(`   Timezone: ${Intl.DateTimeFormat().resolvedOptions().timeZone}\n`);
 
-  // Schedule the task
   cron.schedule(schedule, async () => {
     console.log(`\n🔔 Scheduled task triggered at ${new Date().toLocaleString()}`);
     try {
@@ -37,6 +42,7 @@ function initScheduler() {
   collectAllNews().catch(error => {
     console.error('Error in initial news collection:', error);
   });
+  */
 }
 
 module.exports = { initScheduler };
